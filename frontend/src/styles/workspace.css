@@ -1,0 +1,73 @@
+/* Keep action labels and decision data readable at the same scale. */
+.application-form .field-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 244px), 1fr));
+}
+.reviewed-result > div, .reviewed-result div strong { font-size: 12px; }
+.field-label, .summary-list dt, .summary-list dd, .aside-heading > span:first-child,
+.search-field input, .filter-tabs button, .record-statistics div > span,
+.queue-item-top strong, .queue-search input, .queue-filter select, .timeline-item strong,
+.detail-list dt, .detail-list dd, .review-information h3, .drawer-heading p,
+.request-timeline h3, .reviewed-result blockquote, .button {
+  font-size: 13px;
+}
+.field-hint, .field-error, .textarea-meta, .form-notice p, .aside-checklist p,
+.form-actions > span, .step-track small, .form-section-heading p, .drawer-topline,
+.record-number, .record-statistics small, .record-date, .record-created,
+.records-table th, .records-pagination, .status-badge, .search-field button,
+.detail-list dd small, .detail-reason > span, .review-comment > span, .review-comment p,
+.timeline-item p, .drawer-note, .queue-heading div span, .queue-item-top time,
+.queue-item-bottom small, .queue-item-bottom .status-badge, .queue-search button,
+.queue-footer, .review-detail-topline, .applicant-heading p, .application-date,
+.review-callout span, .review-callout p, .decision-error, .reviewed-result p {
+  font-size: 12px;
+}
+.input-shell input, .reason-field textarea, .decision-form textarea,
+.detail-reason p, .review-comment blockquote, .record-open strong,
+.review-information p, .review-information blockquote, .queue-reason {
+  font-size: 14px;
+}
+.review-information blockquote, .detail-reason p, .review-comment blockquote,
+.reviewed-result blockquote, .record-open strong { overflow-wrap: anywhere; }
+.queue-heading h2 { font-size: 16px; }
+.queue-search, .queue-filter, .search-field { height: 40px; }
+.queue-filter { flex-shrink: 0; }
+.filter-tabs button { gap: 5px; padding-inline: 10px; white-space: nowrap; }
+.filter-tabs button span { font-size: 11px; padding-inline: 4px; }
+.record-statistics strong { line-height: 1.15; }
+.records-table td { padding-block: 16px; }
+.records-table th:nth-child(2) { width: 25%; }
+.records-table th:nth-child(3) { width: 19%; }
+.drawer-topline .icon-button, .review-detail-topline .icon-button { width: 40px; height: 40px; }
+.request-form .field-invalid :is(.input-shell, textarea) { border-color: var(--error); }
+:is(.login-error, .decision-error, .field-error) { animation: reveal .2s ease; }
+@media (min-width: 721px) {
+  .filter-tabs { overflow-x: auto; flex-shrink: 0; max-width: 70%; }
+  .search-field { min-width: 0; }
+}
+@media (max-width: 980px) {
+  .records-toolbar { flex-wrap: wrap; gap: 10px; }
+  .filter-tabs { max-width: 100%; }
+  .search-field { flex: 1 0 180px; }
+}
+@media (max-width: 720px) {
+  .search-field { flex: none; }
+  .records-table td { padding-block: 0; }
+  .filter-tabs button { padding-inline: 5px; font-size: 12px; }
+  .records-heading .button { font-size: 12px; white-space: nowrap; }
+  .records-heading { gap: 8px; flex-wrap: wrap; }
+  .records-heading .page-intro { max-width: 16em; }
+  .records-pagination { font-size: 11px; }
+  .review-detail .button, .application-form .button { min-height: 44px; }
+  .records-pagination .icon-button, .queue-pagination .icon-button { width: 36px; height: 38px; }
+  .step-track > div { display: flex; align-items: center; gap: 4px; flex: none; }
+  .step-track > div > span { padding-top: 0; }
+  .step-track strong { white-space: nowrap; }
+}
+@media (max-width: 480px) {
+  .queue-search input { font-size: 12px; }
+  .records-toolbar { padding-inline: 10px; }
+  .review-detail .applicant-heading p { line-height: 1.65; }
+  .records-heading .page-intro { display: none; }
+  .record-statistics > div { padding-inline: 10px; }
+  .detail-list > div { grid-template-columns: 78px 1fr; }
+}

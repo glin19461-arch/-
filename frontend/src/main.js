@@ -1,0 +1,15 @@
+import { createApp } from 'vue'
+import App from './App.vue'
+import { createAppRouter } from './router.js'
+import './styles/main.css'
+import './styles/records.css'
+import './styles/admin.css'
+import './styles/login.css'
+import './styles/workspace.css'
+import './styles/motion.css'
+import './styles/night.css'
+import './styles/characters.css'
+import './styles/bio.css'
+import './styles/desktop.css'
+
+createApp(App).use(createAppRouter()).mount('#app')

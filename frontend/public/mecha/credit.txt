@@ -1,0 +1,13 @@
+V4-001 白隼 / GYRFALCON · vv4k3r/001
+V4-002 渊鲸 / LEVIATHAN · vv4k3r/002
+V4-003 青鸾 / AZUREWING · vv4k3r/003
+V4-004 赤凰 / FIREBIRD · vv4k3r/004
+© 2026 vv4k3r · MECHAIDOLL 0.4.0
+https://github.com/MapleWaker/MECHAIDOLL
+
+机体设计、网格与预览图采用 CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+本项目使用原版造型，导出 GLB 并附加零件、材质和关节数据。
+调整了灯光、展示姿态和交互，支持用户修改颜色、表面处理与羽翼角度。
+随附资产声明见 ASSETS.md。涂装与关节脚本源于 MECHAIDOLL，许可见 MIT.txt。
+管理员机库增加了场景反射与光学镜片光晕。青鸾卡面及目镜过渡为参考原机型创作的衍生美术。

@@ -6,7 +6,9 @@
 
 **[下载完整程序包（Windows x64，约 32 MB）](https://github.com/glin19461-arch/-/releases/download/v1.0.0/LeaveNote-PC-Win64-20261227-090205.zip)** · [版本与校验文件](https://github.com/glin19461-arch/-/releases/tag/v1.0.0)
 
-请使用上面的程序包。GitHub 自动生成的 Source code 压缩包只包含发布说明与校验文件。
+也可从 [仓库下载目录](downloads/) 获取相同版本的程序包及校验文件。开发者可 [下载 main 分支源码](https://github.com/glin19461-arch/-/archive/refs/heads/main.zip)。v1.0.0 标签保留最早的交付记录，完整代码在 main 分支。
+
+[认证与权限](AUTHENTICATION.md) · [API 文档](docs/api.md) · [桌面交互](docs/desktop-interactions.md) · [机甲资源](docs/mecha.md)
 
 1. 完整解压，保留 `LeaveNote.exe` 旁的 `_internal` 文件夹。
 2. 双击 `LeaveNote.exe`，选择「免登录演示」，点击「启动并打开浏览器」。使用期间保持运行中心开启。
@@ -32,3 +34,22 @@ Get-FileHash .\LeaveNote-PC-Win64-20261227-090205.zip -Algorithm SHA256
 ## 机体与许可
 
 机体设计、网格和预览图来自 vv4k3r 的 [MECHAIDOLL](https://github.com/MapleWaker/MECHAIDOLL)，采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。本项目转换了模型格式，并调整材质、灯光、关节动作和交互。组件许可与详细改动见包内 `licenses` 目录。
+
+## 从源码启动
+
+Windows 开发环境使用 64 位 Python 3.12、Node.js 24 和 npm。解压源码后，在含有 frontend 和 backend 的目录打开 PowerShell。
+
+```powershell
+.\scripts\setup.ps1
+Push-Location backend
+.\.venv\Scripts\python.exe -m flask --app wsgi seed-demo
+Pop-Location
+.\scripts\start-dev.ps1
+```
+
+浏览器打开 http://127.0.0.1:5173/login 。开发预览使用当前标签页的示例数据。切换至账号登录后才能访问本机数据库。首次安装脚本生成私有的 .env，seed-demo 使用其中的两项演示密码创建 student_demo 和 admin，不会覆盖已有账号。开发数据库与桌面版分开保存。
+
+- 结束开发服务可运行 `.\scripts\stop-dev.ps1`。
+- 生成 Windows 包可运行 `.\scripts\build-windows.ps1`，产物位于 `artifacts/release`。
+- 双眼入口和机甲渲染在 `frontend/src/sentinel`、`frontend/src/mecha`。登录和角色授权在 `backend/app/auth.py`，桌面启动器位于 `backend/desktop`。
+- 账号只由本机数据库管理，未对接学校统一身份认证。请勿公开上传本地配置、数据库或会话密钥。

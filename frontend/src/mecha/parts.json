@@ -1,0 +1,3382 @@
+{
+ "V4-001": [
+  {
+   "id": "A01",
+   "label": "头盔主壳",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "A02",
+   "label": "内衬骨架",
+   "key": "joint",
+   "color": "#282e3b"
+  },
+  {
+   "id": "A03",
+   "label": "后脑护环",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "A04",
+   "label": "光学面罩",
+   "key": "glass",
+   "color": "#0b2128"
+  },
+  {
+   "id": "A05",
+   "label": "双目传感器",
+   "key": "light",
+   "color": "#4bffed"
+  },
+  {
+   "id": "A06",
+   "label": "前颊面甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "A07",
+   "label": "下颌护块",
+   "key": "dark",
+   "color": "#424c60"
+  },
+  {
+   "id": "A08",
+   "label": "眉部装甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "A09",
+   "label": "额心护板",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "A10",
+   "label": "头顶导流罩",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "A11",
+   "label": "右颊侧护甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "A12",
+   "label": "右耳部圆盘",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "A13",
+   "label": "右通讯天线",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "A14",
+   "label": "右天线端帽",
+   "key": "orange",
+   "color": "#ff7029"
+  },
+  {
+   "id": "A15",
+   "label": "左颊侧护甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "A16",
+   "label": "左耳部圆盘",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "A17",
+   "label": "左通讯天线",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "A18",
+   "label": "左天线端帽",
+   "key": "orange",
+   "color": "#ff7029"
+  },
+  {
+   "id": "B01",
+   "label": "颈部转轴",
+   "key": "joint",
+   "color": "#282e3b"
+  },
+  {
+   "id": "B02",
+   "label": "胸腔主架",
+   "key": "dark",
+   "color": "#424c60"
+  },
+  {
+   "id": "B03",
+   "label": "锁骨护甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "B04",
+   "label": "胸部中央装甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "B05",
+   "label": "腹部主甲",
+   "key": "dark",
+   "color": "#424c60"
+  },
+  {
+   "id": "B06",
+   "label": "胸部动力舱",
+   "key": "orange",
+   "color": "#ff7029"
+  },
+  {
+   "id": "B07",
+   "label": "右胸外甲",
+   "key": "dark",
+   "color": "#424c60"
+  },
+  {
+   "id": "B08",
+   "label": "右散热格栅",
+   "key": "orange",
+   "color": "#ff7029"
+  },
+  {
+   "id": "B09",
+   "label": "左胸外甲",
+   "key": "dark",
+   "color": "#424c60"
+  },
+  {
+   "id": "B10",
+   "label": "左散热格栅",
+   "key": "orange",
+   "color": "#ff7029"
+  },
+  {
+   "id": "C01",
+   "label": "背包框体",
+   "key": "dark",
+   "color": "#424c60"
+  },
+  {
+   "id": "C02",
+   "label": "背包检修盖",
+   "key": "dark",
+   "color": "#424c60"
+  },
+  {
+   "id": "C03",
+   "label": "左背包风道",
+   "key": "joint",
+   "color": "#282e3b"
+  },
+  {
+   "id": "C04",
+   "label": "右背包风道",
+   "key": "joint",
+   "color": "#282e3b"
+  },
+  {
+   "id": "D01",
+   "label": "髋部骨架",
+   "key": "joint",
+   "color": "#282e3b"
+  },
+  {
+   "id": "D02",
+   "label": "中央裙甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "D03",
+   "label": "腰扣",
+   "key": "orange",
+   "color": "#ff7029"
+  },
+  {
+   "id": "D04",
+   "label": "后腰护甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "D05",
+   "label": "左前裙甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "D06",
+   "label": "左后裙甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "D07",
+   "label": "左侧裙甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "D08",
+   "label": "右前裙甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "D09",
+   "label": "右后裙甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "D10",
+   "label": "右侧裙甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "E01",
+   "label": "肩部转轴",
+   "key": "joint",
+   "color": "#282e3b"
+  },
+  {
+   "id": "E02",
+   "label": "肩甲内框",
+   "key": "dark",
+   "color": "#424c60"
+  },
+  {
+   "id": "E03",
+   "label": "肩甲顶盖",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "E04",
+   "label": "肩甲前板",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "E05",
+   "label": "肩甲后板",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "E06",
+   "label": "上臂装甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "E07",
+   "label": "肘部铰链",
+   "key": "joint",
+   "color": "#282e3b"
+  },
+  {
+   "id": "E08",
+   "label": "前臂装甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "E09",
+   "label": "前臂外护板",
+   "key": "orange",
+   "color": "#ff7029"
+  },
+  {
+   "id": "E10",
+   "label": "腕部护环",
+   "key": "orange",
+   "color": "#ff7029"
+  },
+  {
+   "id": "E11",
+   "label": "掌部骨架",
+   "key": "joint",
+   "color": "#282e3b"
+  },
+  {
+   "id": "E12",
+   "label": "指节组件",
+   "key": "joint",
+   "color": "#282e3b"
+  },
+  {
+   "id": "E13",
+   "label": "手背护甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "F01",
+   "label": "肩部转轴",
+   "key": "joint",
+   "color": "#282e3b"
+  },
+  {
+   "id": "F02",
+   "label": "肩甲内框",
+   "key": "dark",
+   "color": "#424c60"
+  },
+  {
+   "id": "F03",
+   "label": "肩甲顶盖",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "F04",
+   "label": "肩甲前板",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "F05",
+   "label": "肩甲后板",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "F06",
+   "label": "上臂装甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "F07",
+   "label": "肘部铰链",
+   "key": "joint",
+   "color": "#282e3b"
+  },
+  {
+   "id": "F08",
+   "label": "前臂装甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "F09",
+   "label": "前臂外护板",
+   "key": "orange",
+   "color": "#ff7029"
+  },
+  {
+   "id": "F10",
+   "label": "腕部护环",
+   "key": "orange",
+   "color": "#ff7029"
+  },
+  {
+   "id": "F11",
+   "label": "掌部骨架",
+   "key": "joint",
+   "color": "#282e3b"
+  },
+  {
+   "id": "F12",
+   "label": "指节组件",
+   "key": "joint",
+   "color": "#282e3b"
+  },
+  {
+   "id": "F13",
+   "label": "手背护甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "G01",
+   "label": "大腿护甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "G02",
+   "label": "膝关节",
+   "key": "joint",
+   "color": "#282e3b"
+  },
+  {
+   "id": "G03",
+   "label": "膝甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "G04",
+   "label": "膝甲嵌板",
+   "key": "dark",
+   "color": "#424c60"
+  },
+  {
+   "id": "G05",
+   "label": "小腿外壳",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "G06",
+   "label": "胫部护甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "G07",
+   "label": "踝关节",
+   "key": "joint",
+   "color": "#282e3b"
+  },
+  {
+   "id": "G08",
+   "label": "后跟",
+   "key": "dark",
+   "color": "#424c60"
+  },
+  {
+   "id": "G09",
+   "label": "前掌底座",
+   "key": "dark",
+   "color": "#424c60"
+  },
+  {
+   "id": "G10",
+   "label": "脚背甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "G11",
+   "label": "后跟护甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "G12",
+   "label": "足尖标识",
+   "key": "orange",
+   "color": "#ff7029"
+  },
+  {
+   "id": "G13",
+   "label": "踝部护板",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "G14",
+   "label": "踝轴盖",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "H01",
+   "label": "大腿护甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "H02",
+   "label": "膝关节",
+   "key": "joint",
+   "color": "#282e3b"
+  },
+  {
+   "id": "H03",
+   "label": "膝甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "H04",
+   "label": "膝甲嵌板",
+   "key": "dark",
+   "color": "#424c60"
+  },
+  {
+   "id": "H05",
+   "label": "小腿外壳",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "H06",
+   "label": "胫部护甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "H07",
+   "label": "踝关节",
+   "key": "joint",
+   "color": "#282e3b"
+  },
+  {
+   "id": "H08",
+   "label": "后跟",
+   "key": "dark",
+   "color": "#424c60"
+  },
+  {
+   "id": "H09",
+   "label": "前掌底座",
+   "key": "dark",
+   "color": "#424c60"
+  },
+  {
+   "id": "H10",
+   "label": "脚背甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "H11",
+   "label": "后跟护甲",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "H12",
+   "label": "足尖标识",
+   "key": "orange",
+   "color": "#ff7029"
+  },
+  {
+   "id": "H13",
+   "label": "踝部护板",
+   "key": "white",
+   "color": "#f1f0e8"
+  },
+  {
+   "id": "H14",
+   "label": "踝轴盖",
+   "key": "white",
+   "color": "#f1f0e8"
+  }
+ ],
+ "V4-002": [
+  {
+   "id": "A01",
+   "label": "耐压盔顶",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "A02",
+   "label": "纵向导流脊",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "A03",
+   "label": "主测深镜",
+   "key": "orange",
+   "color": "#ffb82a"
+  },
+  {
+   "id": "A04",
+   "label": "密封内胆",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "A05",
+   "label": "后颈护壳",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "A06",
+   "label": "后脑围甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "A07",
+   "label": "光学暗窗",
+   "key": "glass",
+   "color": "#08273c"
+  },
+  {
+   "id": "A08",
+   "label": "双目光学阵列",
+   "key": "light",
+   "color": "#27ebdf"
+  },
+  {
+   "id": "A09",
+   "label": "眉部防撞甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "A10",
+   "label": "额心护块",
+   "key": "orange",
+   "color": "#ffb82a"
+  },
+  {
+   "id": "A11",
+   "label": "分流面甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "A12",
+   "label": "下颌护舷",
+   "key": "shade",
+   "color": "#235eac"
+  },
+  {
+   "id": "A13",
+   "label": "左颊甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "A14",
+   "label": "左声呐底座",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "A15",
+   "label": "左圆阵声呐",
+   "key": "shade",
+   "color": "#235eac"
+  },
+  {
+   "id": "A16",
+   "label": "左测距探头",
+   "key": "steel",
+   "color": "#90a1b5"
+  },
+  {
+   "id": "A17",
+   "label": "右颊甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "A18",
+   "label": "右声呐底座",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "A19",
+   "label": "右圆阵声呐",
+   "key": "shade",
+   "color": "#235eac"
+  },
+  {
+   "id": "A20",
+   "label": "右测距探头",
+   "key": "steel",
+   "color": "#90a1b5"
+  },
+  {
+   "id": "B01",
+   "label": "耐压胸舱",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "B02",
+   "label": "颈部回转台",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "B03",
+   "label": "锁骨护圈",
+   "key": "steel",
+   "color": "#90a1b5"
+  },
+  {
+   "id": "B04",
+   "label": "胸前导流板",
+   "key": "shade",
+   "color": "#235eac"
+  },
+  {
+   "id": "B05",
+   "label": "左胸舷甲",
+   "key": "shade",
+   "color": "#235eac"
+  },
+  {
+   "id": "B06",
+   "label": "左进水格栅",
+   "key": "orange",
+   "color": "#ffb82a"
+  },
+  {
+   "id": "B07",
+   "label": "左腹侧护壳",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "B08",
+   "label": "右胸舷甲",
+   "key": "shade",
+   "color": "#235eac"
+  },
+  {
+   "id": "B09",
+   "label": "右进水格栅",
+   "key": "orange",
+   "color": "#ffb82a"
+  },
+  {
+   "id": "B10",
+   "label": "右腹侧护壳",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "D01",
+   "label": "腰部旋轴",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "D02",
+   "label": "骨盆承架",
+   "key": "dark",
+   "color": "#233958"
+  },
+  {
+   "id": "D03",
+   "label": "前腰中甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "D04",
+   "label": "尾椎护块",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "D05",
+   "label": "左前裙甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "D06",
+   "label": "左裙甲锁盖",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "D07",
+   "label": "左髋侧挡板",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "D08",
+   "label": "左后裙甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "D09",
+   "label": "右前裙甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "D10",
+   "label": "右裙甲锁盖",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "D11",
+   "label": "右髋侧挡板",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "D12",
+   "label": "右后裙甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "C01",
+   "label": "潜航背架",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "C02",
+   "label": "深度控制舱",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "C03",
+   "label": "左冷却舱",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "C04",
+   "label": "左矢量支架",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "C05",
+   "label": "左推进器转台",
+   "key": "steel",
+   "color": "#90a1b5"
+  },
+  {
+   "id": "C06",
+   "label": "左中空涵道",
+   "key": "dark",
+   "color": "#233958"
+  },
+  {
+   "id": "C07",
+   "label": "左环形叶轮",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "C08",
+   "label": "左涵道导光环",
+   "key": "light",
+   "color": "#27ebdf"
+  },
+  {
+   "id": "C09",
+   "label": "左推进器外壳",
+   "key": "shade",
+   "color": "#235eac"
+  },
+  {
+   "id": "C10",
+   "label": "左喷口瓣甲 1",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "C11",
+   "label": "左喷口瓣甲 2",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "C12",
+   "label": "左喷口瓣甲 3",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "C13",
+   "label": "左喷口瓣甲 4",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "C14",
+   "label": "左喷口瓣甲 5",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "C15",
+   "label": "左喷口瓣甲 6",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "C16",
+   "label": "右冷却舱",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "C17",
+   "label": "右矢量支架",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "C18",
+   "label": "右推进器转台",
+   "key": "steel",
+   "color": "#90a1b5"
+  },
+  {
+   "id": "C19",
+   "label": "右中空涵道",
+   "key": "dark",
+   "color": "#233958"
+  },
+  {
+   "id": "C20",
+   "label": "右环形叶轮",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "C21",
+   "label": "右涵道导光环",
+   "key": "light",
+   "color": "#27ebdf"
+  },
+  {
+   "id": "C22",
+   "label": "右推进器外壳",
+   "key": "shade",
+   "color": "#235eac"
+  },
+  {
+   "id": "C23",
+   "label": "右喷口瓣甲 1",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "C24",
+   "label": "右喷口瓣甲 2",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "C25",
+   "label": "右喷口瓣甲 3",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "C26",
+   "label": "右喷口瓣甲 4",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "C27",
+   "label": "右喷口瓣甲 5",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "C28",
+   "label": "右喷口瓣甲 6",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "E01",
+   "label": "肩部旋转轴",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "E02",
+   "label": "肩顶导流罩",
+   "key": "shade",
+   "color": "#235eac"
+  },
+  {
+   "id": "E03",
+   "label": "潜航肩甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "E04",
+   "label": "编号装甲与探照灯",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "E05",
+   "label": "外肩声呐座",
+   "key": "shade",
+   "color": "#235eac"
+  },
+  {
+   "id": "E06",
+   "label": "折叠稳定鳍",
+   "key": "shade",
+   "color": "#235eac"
+  },
+  {
+   "id": "E07",
+   "label": "上臂伸缩套",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "E08",
+   "label": "肘部铰链",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "E09",
+   "label": "前臂抗压护板",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "E10",
+   "label": "潜水腕箍",
+   "key": "shade",
+   "color": "#235eac"
+  },
+  {
+   "id": "E11",
+   "label": "手掌与腕轴",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "E12",
+   "label": "手背甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "E13",
+   "label": "四指关节组",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "E14",
+   "label": "对握拇指",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "F01",
+   "label": "肩部旋转轴",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "F02",
+   "label": "肩顶导流罩",
+   "key": "shade",
+   "color": "#235eac"
+  },
+  {
+   "id": "F03",
+   "label": "潜航肩甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "F04",
+   "label": "编号装甲与探照灯",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "F05",
+   "label": "外肩声呐座",
+   "key": "shade",
+   "color": "#235eac"
+  },
+  {
+   "id": "F06",
+   "label": "折叠稳定鳍",
+   "key": "shade",
+   "color": "#235eac"
+  },
+  {
+   "id": "F07",
+   "label": "上臂伸缩套",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "F08",
+   "label": "肘部铰链",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "F09",
+   "label": "前臂抗压护板",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "F10",
+   "label": "潜水腕箍",
+   "key": "shade",
+   "color": "#235eac"
+  },
+  {
+   "id": "F11",
+   "label": "手掌与腕轴",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "F12",
+   "label": "手背甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "F13",
+   "label": "四指关节组",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "F14",
+   "label": "对握拇指",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "G01",
+   "label": "髋部连接轴",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "G02",
+   "label": "大腿外甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "G03",
+   "label": "膝部铰链",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "G04",
+   "label": "胫骨主甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "G05",
+   "label": "小腿耐压舱",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "G06",
+   "label": "膝盖护盾",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "G07",
+   "label": "膝甲锁片",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "G08",
+   "label": "踝关节",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "G09",
+   "label": "踝部护环",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "G10",
+   "label": "踝轴与端盖",
+   "key": "steel",
+   "color": "#90a1b5"
+  },
+  {
+   "id": "G11",
+   "label": "压载靴底",
+   "key": "dark",
+   "color": "#233958"
+  },
+  {
+   "id": "G12",
+   "label": "后跟压载块",
+   "key": "shade",
+   "color": "#235eac"
+  },
+  {
+   "id": "G13",
+   "label": "脚背护甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "G14",
+   "label": "靴尖护板",
+   "key": "shade",
+   "color": "#235eac"
+  },
+  {
+   "id": "H01",
+   "label": "髋部连接轴",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "H02",
+   "label": "大腿外甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "H03",
+   "label": "膝部铰链",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "H04",
+   "label": "胫骨主甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "H05",
+   "label": "小腿耐压舱",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "H06",
+   "label": "膝盖护盾",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "H07",
+   "label": "膝甲锁片",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "H08",
+   "label": "踝关节",
+   "key": "joint",
+   "color": "#353b46"
+  },
+  {
+   "id": "H09",
+   "label": "踝部护环",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "H10",
+   "label": "踝轴与端盖",
+   "key": "steel",
+   "color": "#90a1b5"
+  },
+  {
+   "id": "H11",
+   "label": "压载靴底",
+   "key": "dark",
+   "color": "#233958"
+  },
+  {
+   "id": "H12",
+   "label": "后跟压载块",
+   "key": "shade",
+   "color": "#235eac"
+  },
+  {
+   "id": "H13",
+   "label": "脚背护甲",
+   "key": "white",
+   "color": "#edf1f6"
+  },
+  {
+   "id": "H14",
+   "label": "靴尖护板",
+   "key": "shade",
+   "color": "#235eac"
+  }
+ ],
+ "V4-003": [
+  {
+   "id": "A01",
+   "label": "内盔与颈窝",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "A02",
+   "label": "霜白穹顶",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "A03",
+   "label": "后枕弧甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "A04",
+   "label": "后颈环甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "A05",
+   "label": "苍蓝高冠",
+   "key": "orange",
+   "color": "#356cc4"
+  },
+  {
+   "id": "A06",
+   "label": "冠前风口",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "A07",
+   "label": "折锋额甲",
+   "key": "orange",
+   "color": "#356cc4"
+  },
+  {
+   "id": "A08",
+   "label": "深槽视窗",
+   "key": "ink",
+   "color": "#101a2b"
+  },
+  {
+   "id": "A09",
+   "label": "双折面罩",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "A10",
+   "label": "下颌护块",
+   "key": "dark",
+   "color": "#3d4e79"
+  },
+  {
+   "id": "A11",
+   "label": "前额衬甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "A12",
+   "label": "右掠风眉甲",
+   "key": "orange",
+   "color": "#356cc4"
+  },
+  {
+   "id": "A13",
+   "label": "右青光镜片",
+   "key": "light",
+   "color": "#40eaf7"
+  },
+  {
+   "id": "A14",
+   "label": "右折线护颊",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "A15",
+   "label": "左掠风眉甲",
+   "key": "orange",
+   "color": "#356cc4"
+  },
+  {
+   "id": "A16",
+   "label": "左青光镜片",
+   "key": "light",
+   "color": "#40eaf7"
+  },
+  {
+   "id": "A17",
+   "label": "左折线护颊",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "A18",
+   "label": "右耳舱",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "A19",
+   "label": "右耳舱格栅",
+   "key": "ink",
+   "color": "#101a2b"
+  },
+  {
+   "id": "A20",
+   "label": "右耳侧斜扣",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "A21",
+   "label": "右上冠羽",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "A22",
+   "label": "右后冠羽",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "A23",
+   "label": "左耳舱",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "A24",
+   "label": "左耳舱格栅",
+   "key": "ink",
+   "color": "#101a2b"
+  },
+  {
+   "id": "A25",
+   "label": "左耳侧斜扣",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "A26",
+   "label": "左上冠羽",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "A27",
+   "label": "左后冠羽",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "B01",
+   "label": "胸腔承力架",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "B02",
+   "label": "颈轴与锁环",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "B03",
+   "label": "腹部束甲",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "B04",
+   "label": "锁骨护环",
+   "key": "steel",
+   "color": "#edbd70"
+  },
+  {
+   "id": "B05",
+   "label": "胸骨龙骨",
+   "key": "dark",
+   "color": "#3d4e79"
+  },
+  {
+   "id": "B06",
+   "label": "胸骨金色嵌片",
+   "key": "steel",
+   "color": "#edbd70"
+  },
+  {
+   "id": "B07",
+   "label": "菱窗护座",
+   "key": "ink",
+   "color": "#101a2b"
+  },
+  {
+   "id": "B08",
+   "label": "巡航仪晶窗",
+   "key": "light",
+   "color": "#40eaf7"
+  },
+  {
+   "id": "B09",
+   "label": "巡航仪扣环",
+   "key": "steel",
+   "color": "#edbd70"
+  },
+  {
+   "id": "B10",
+   "label": "左外胸甲",
+   "key": "dark",
+   "color": "#3d4e79"
+  },
+  {
+   "id": "B11",
+   "label": "左导流框",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "B12",
+   "label": "左金色导流翼",
+   "key": "steel",
+   "color": "#edbd70"
+  },
+  {
+   "id": "B13",
+   "label": "右外胸甲",
+   "key": "dark",
+   "color": "#3d4e79"
+  },
+  {
+   "id": "B14",
+   "label": "右导流框",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "B15",
+   "label": "右金色导流翼",
+   "key": "steel",
+   "color": "#edbd70"
+  },
+  {
+   "id": "C01",
+   "label": "背包基座",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "C02",
+   "label": "背脊主甲",
+   "key": "dark",
+   "color": "#3d4e79"
+  },
+  {
+   "id": "C03",
+   "label": "背脊航灯",
+   "key": "light",
+   "color": "#40eaf7"
+  },
+  {
+   "id": "C04",
+   "label": "左背包风栅",
+   "key": "dark",
+   "color": "#3d4e79"
+  },
+  {
+   "id": "C05",
+   "label": "左翼梁",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "C06",
+   "label": "左分翼轴座",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "C07",
+   "label": "左翼轴金环",
+   "key": "steel",
+   "color": "#edbd70"
+  },
+  {
+   "id": "C08",
+   "label": "左翼轴锁盘",
+   "key": "steel",
+   "color": "#edbd70"
+  },
+  {
+   "id": "C09",
+   "label": "左上翼导流罩",
+   "key": "orange",
+   "color": "#356cc4"
+  },
+  {
+   "id": "C10",
+   "label": "左下翼导流罩",
+   "key": "orange",
+   "color": "#356cc4"
+  },
+  {
+   "id": "C11",
+   "label": "左上翼长翎",
+   "key": "orange",
+   "color": "#356cc4"
+  },
+  {
+   "id": "C12",
+   "label": "左上翼长翎白尖",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "C13",
+   "label": "左上翼中翎",
+   "key": "orange",
+   "color": "#356cc4"
+  },
+  {
+   "id": "C14",
+   "label": "左上翼中翎白尖",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "C15",
+   "label": "左上翼短翎",
+   "key": "dark",
+   "color": "#3d4e79"
+  },
+  {
+   "id": "C16",
+   "label": "左上翼短翎白尖",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "C17",
+   "label": "左下翼长翎",
+   "key": "dark",
+   "color": "#3d4e79"
+  },
+  {
+   "id": "C18",
+   "label": "左下翼长翎白尖",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "C19",
+   "label": "左下翼中翎",
+   "key": "dark",
+   "color": "#3d4e79"
+  },
+  {
+   "id": "C20",
+   "label": "左下翼中翎白尖",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "C21",
+   "label": "左下翼短翎",
+   "key": "dark",
+   "color": "#3d4e79"
+  },
+  {
+   "id": "C22",
+   "label": "左下翼短翎白尖",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "C23",
+   "label": "右背包风栅",
+   "key": "dark",
+   "color": "#3d4e79"
+  },
+  {
+   "id": "C24",
+   "label": "右翼梁",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "C25",
+   "label": "右分翼轴座",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "C26",
+   "label": "右翼轴金环",
+   "key": "steel",
+   "color": "#edbd70"
+  },
+  {
+   "id": "C27",
+   "label": "右翼轴锁盘",
+   "key": "steel",
+   "color": "#edbd70"
+  },
+  {
+   "id": "C28",
+   "label": "右上翼导流罩",
+   "key": "orange",
+   "color": "#356cc4"
+  },
+  {
+   "id": "C29",
+   "label": "右下翼导流罩",
+   "key": "orange",
+   "color": "#356cc4"
+  },
+  {
+   "id": "C30",
+   "label": "右上翼长翎",
+   "key": "orange",
+   "color": "#356cc4"
+  },
+  {
+   "id": "C31",
+   "label": "右上翼长翎白尖",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "C32",
+   "label": "右上翼中翎",
+   "key": "orange",
+   "color": "#356cc4"
+  },
+  {
+   "id": "C33",
+   "label": "右上翼中翎白尖",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "C34",
+   "label": "右上翼短翎",
+   "key": "dark",
+   "color": "#3d4e79"
+  },
+  {
+   "id": "C35",
+   "label": "右上翼短翎白尖",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "C36",
+   "label": "右下翼长翎",
+   "key": "dark",
+   "color": "#3d4e79"
+  },
+  {
+   "id": "C37",
+   "label": "右下翼长翎白尖",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "C38",
+   "label": "右下翼中翎",
+   "key": "dark",
+   "color": "#3d4e79"
+  },
+  {
+   "id": "C39",
+   "label": "右下翼中翎白尖",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "C40",
+   "label": "右下翼短翎",
+   "key": "dark",
+   "color": "#3d4e79"
+  },
+  {
+   "id": "C41",
+   "label": "右下翼短翎白尖",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "D01",
+   "label": "髋部轴座",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "D02",
+   "label": "裙甲铰座",
+   "key": "shade",
+   "color": "#9fadc1"
+  },
+  {
+   "id": "D03",
+   "label": "中裙前甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "D04",
+   "label": "朱砂腰扣",
+   "key": "glass",
+   "color": "#d13829"
+  },
+  {
+   "id": "D05",
+   "label": "中裙下护块",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "D06",
+   "label": "中裙后甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "D07",
+   "label": "左髋前裙甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "D08",
+   "label": "左前裙叠片",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "D09",
+   "label": "左髋后裙甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "D10",
+   "label": "左外髋悬甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "D11",
+   "label": "左侧裙压条",
+   "key": "shade",
+   "color": "#9fadc1"
+  },
+  {
+   "id": "D12",
+   "label": "右髋前裙甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "D13",
+   "label": "右前裙叠片",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "D14",
+   "label": "右髋后裙甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "D15",
+   "label": "右外髋悬甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "D16",
+   "label": "右侧裙压条",
+   "key": "shade",
+   "color": "#9fadc1"
+  },
+  {
+   "id": "E01",
+   "label": "肩根伸缩轴",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "E02",
+   "label": "肩球与转架",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "E03",
+   "label": "浮动肩架",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "E04",
+   "label": "飞肩上盖",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "E05",
+   "label": "肩前折线护边",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "E06",
+   "label": "肩侧百叶窗",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "E07",
+   "label": "上臂瓷白护套",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "E08",
+   "label": "肘部三节转子",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "E09",
+   "label": "小臂分叉护甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "E10",
+   "label": "钴蓝腕箍",
+   "key": "orange",
+   "color": "#356cc4"
+  },
+  {
+   "id": "E11",
+   "label": "臂侧导流翼",
+   "key": "orange",
+   "color": "#356cc4"
+  },
+  {
+   "id": "E12",
+   "label": "腕球与掌骨",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "E13",
+   "label": "手背盾甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "E14",
+   "label": "拇指",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "E15",
+   "label": "食指",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "E16",
+   "label": "中指",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "E17",
+   "label": "无名指",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "E18",
+   "label": "小指",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "F01",
+   "label": "肩根伸缩轴",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "F02",
+   "label": "肩球与转架",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "F03",
+   "label": "浮动肩架",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "F04",
+   "label": "飞肩上盖",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "F05",
+   "label": "肩前折线护边",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "F06",
+   "label": "肩侧百叶窗",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "F07",
+   "label": "上臂瓷白护套",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "F08",
+   "label": "肘部三节转子",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "F09",
+   "label": "小臂分叉护甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "F10",
+   "label": "钴蓝腕箍",
+   "key": "orange",
+   "color": "#356cc4"
+  },
+  {
+   "id": "F11",
+   "label": "臂侧导流翼",
+   "key": "orange",
+   "color": "#356cc4"
+  },
+  {
+   "id": "F12",
+   "label": "腕球与掌骨",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "F13",
+   "label": "手背盾甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "F14",
+   "label": "拇指",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "F15",
+   "label": "食指",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "F16",
+   "label": "中指",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "F17",
+   "label": "无名指",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "F18",
+   "label": "小指",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "G01",
+   "label": "髋球与股轴",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "G02",
+   "label": "大腿斜甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "G03",
+   "label": "膝转子",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "G04",
+   "label": "折脊膝盾",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "G05",
+   "label": "膝盾下嵌块",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "G06",
+   "label": "胫骨与膝窝",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "G07",
+   "label": "内侧胫甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "G08",
+   "label": "外侧胫甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "G09",
+   "label": "胫前护板",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "G10",
+   "label": "踝部关节",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "G11",
+   "label": "跨踝足背甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "G12",
+   "label": "踝轴铜盖",
+   "key": "steel",
+   "color": "#edbd70"
+  },
+  {
+   "id": "G13",
+   "label": "靴内支架",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "G14",
+   "label": "靴后跟",
+   "key": "dark",
+   "color": "#3d4e79"
+  },
+  {
+   "id": "G15",
+   "label": "前掌鞋底",
+   "key": "ink",
+   "color": "#101a2b"
+  },
+  {
+   "id": "G16",
+   "label": "钴蓝趾甲",
+   "key": "orange",
+   "color": "#356cc4"
+  },
+  {
+   "id": "G17",
+   "label": "足背斜甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "H01",
+   "label": "髋球与股轴",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "H02",
+   "label": "大腿斜甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "H03",
+   "label": "膝转子",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "H04",
+   "label": "折脊膝盾",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "H05",
+   "label": "膝盾下嵌块",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "H06",
+   "label": "胫骨与膝窝",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "H07",
+   "label": "内侧胫甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "H08",
+   "label": "外侧胫甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "H09",
+   "label": "胫前护板",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "H10",
+   "label": "踝部关节",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "H11",
+   "label": "跨踝足背甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  },
+  {
+   "id": "H12",
+   "label": "踝轴铜盖",
+   "key": "steel",
+   "color": "#edbd70"
+  },
+  {
+   "id": "H13",
+   "label": "靴内支架",
+   "key": "joint",
+   "color": "#374256"
+  },
+  {
+   "id": "H14",
+   "label": "靴后跟",
+   "key": "dark",
+   "color": "#3d4e79"
+  },
+  {
+   "id": "H15",
+   "label": "前掌鞋底",
+   "key": "ink",
+   "color": "#101a2b"
+  },
+  {
+   "id": "H16",
+   "label": "钴蓝趾甲",
+   "key": "orange",
+   "color": "#356cc4"
+  },
+  {
+   "id": "H17",
+   "label": "足背斜甲",
+   "key": "white",
+   "color": "#eaf0f7"
+  }
+ ],
+ "V4-004": [
+  {
+   "id": "A01",
+   "label": "盔胆与颈座",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "A02",
+   "label": "珠白顶盔",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "A03",
+   "label": "后枕瓦甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "A04",
+   "label": "颈后护圈",
+   "key": "shade",
+   "color": "#aab2c1"
+  },
+  {
+   "id": "A05",
+   "label": "后枕光学舱",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "A06",
+   "label": "彗尾高脊",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "A07",
+   "label": "额顶风口",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "A08",
+   "label": "赤隼额钩",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "A09",
+   "label": "右绯焰额翼",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "A10",
+   "label": "左绯焰额翼",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "A11",
+   "label": "双弧眉甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "A12",
+   "label": "深嵌眼眶",
+   "key": "ink",
+   "color": "#181825"
+  },
+  {
+   "id": "A13",
+   "label": "折面呼吸罩",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "A14",
+   "label": "赤玉颏甲",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "A15",
+   "label": "右额侧轴扣",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "A16",
+   "label": "右薄荷光眼",
+   "key": "light",
+   "color": "#44ffc2"
+  },
+  {
+   "id": "A17",
+   "label": "右导流颊甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "A18",
+   "label": "右面甲侧导口",
+   "key": "ink",
+   "color": "#181825"
+  },
+  {
+   "id": "A19",
+   "label": "左额侧轴扣",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "A20",
+   "label": "左薄荷光眼",
+   "key": "light",
+   "color": "#44ffc2"
+  },
+  {
+   "id": "A21",
+   "label": "左导流颊甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "A22",
+   "label": "左面甲侧导口",
+   "key": "ink",
+   "color": "#181825"
+  },
+  {
+   "id": "A23",
+   "label": "右棱面耳仓",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "A24",
+   "label": "右耳翼转盘",
+   "key": "shade",
+   "color": "#aab2c1"
+  },
+  {
+   "id": "A25",
+   "label": "右耳仓双窗",
+   "key": "ink",
+   "color": "#181825"
+  },
+  {
+   "id": "A26",
+   "label": "右白彗耳鳍",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "A27",
+   "label": "左棱面耳仓",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "A28",
+   "label": "左耳翼转盘",
+   "key": "shade",
+   "color": "#aab2c1"
+  },
+  {
+   "id": "A29",
+   "label": "左耳仓双窗",
+   "key": "ink",
+   "color": "#181825"
+  },
+  {
+   "id": "A30",
+   "label": "左白彗耳鳍",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "B01",
+   "label": "胸腔承架",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "B02",
+   "label": "颈部转轴",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "B03",
+   "label": "腰腹叠甲",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "B04",
+   "label": "白瓷锁骨甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "B05",
+   "label": "靛蓝胸骨",
+   "key": "dark",
+   "color": "#364568"
+  },
+  {
+   "id": "B06",
+   "label": "日轮眉檐",
+   "key": "dark",
+   "color": "#364568"
+  },
+  {
+   "id": "B07",
+   "label": "八角光学座",
+   "key": "ink",
+   "color": "#181825"
+  },
+  {
+   "id": "B08",
+   "label": "日轮铜环",
+   "key": "steel",
+   "color": "#ff9045"
+  },
+  {
+   "id": "B09",
+   "label": "日轮聚光镜",
+   "key": "steel",
+   "color": "#ff9045"
+  },
+  {
+   "id": "B10",
+   "label": "左胸侧装甲",
+   "key": "dark",
+   "color": "#364568"
+  },
+  {
+   "id": "B11",
+   "label": "左散热窗框",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "B12",
+   "label": "左双层铜栅",
+   "key": "steel",
+   "color": "#ff9045"
+  },
+  {
+   "id": "B13",
+   "label": "右胸侧装甲",
+   "key": "dark",
+   "color": "#364568"
+  },
+  {
+   "id": "B14",
+   "label": "右散热窗框",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "B15",
+   "label": "右双层铜栅",
+   "key": "steel",
+   "color": "#ff9045"
+  },
+  {
+   "id": "C01",
+   "label": "日轮基座",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "C02",
+   "label": "日轮背甲",
+   "key": "dark",
+   "color": "#364568"
+  },
+  {
+   "id": "C03",
+   "label": "日轮铜冠",
+   "key": "steel",
+   "color": "#ff9045"
+  },
+  {
+   "id": "C04",
+   "label": "日轮芯镜",
+   "key": "glass",
+   "color": "#ff7097"
+  },
+  {
+   "id": "C05",
+   "label": "左日轮散热鳍",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "C06",
+   "label": "左展翼承架",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "C07",
+   "label": "左日冕分翼轴座",
+   "key": "dark",
+   "color": "#364568"
+  },
+  {
+   "id": "C08",
+   "label": "左翼轴铜箍",
+   "key": "steel",
+   "color": "#ff9045"
+  },
+  {
+   "id": "C09",
+   "label": "左上翼叠甲",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "C10",
+   "label": "左上翼前缘连接榫",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "C11",
+   "label": "左上翼彗弧主甲",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "C12",
+   "label": "左上翼根部整流甲",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "C13",
+   "label": "左上翼霞光晶片",
+   "key": "glass",
+   "color": "#ff7097"
+  },
+  {
+   "id": "C14",
+   "label": "左上翼晶片夹梁",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "C15",
+   "label": "左上翼晶片滑座",
+   "key": "dark",
+   "color": "#364568"
+  },
+  {
+   "id": "C16",
+   "label": "左下翼霞光晶片",
+   "key": "glass",
+   "color": "#ff7097"
+  },
+  {
+   "id": "C17",
+   "label": "左下翼晶片夹梁",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "C18",
+   "label": "左下翼晶片滑座",
+   "key": "dark",
+   "color": "#364568"
+  },
+  {
+   "id": "C19",
+   "label": "左下翼根甲",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "C20",
+   "label": "左下翼彗尾后掠甲",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "C21",
+   "label": "左下翼彗尾晶缘",
+   "key": "glass",
+   "color": "#ff7097"
+  },
+  {
+   "id": "C22",
+   "label": "右日轮散热鳍",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "C23",
+   "label": "右展翼承架",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "C24",
+   "label": "右日冕分翼轴座",
+   "key": "dark",
+   "color": "#364568"
+  },
+  {
+   "id": "C25",
+   "label": "右翼轴铜箍",
+   "key": "steel",
+   "color": "#ff9045"
+  },
+  {
+   "id": "C26",
+   "label": "右上翼叠甲",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "C27",
+   "label": "右上翼前缘连接榫",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "C28",
+   "label": "右上翼彗弧主甲",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "C29",
+   "label": "右上翼根部整流甲",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "C30",
+   "label": "右上翼霞光晶片",
+   "key": "glass",
+   "color": "#ff7097"
+  },
+  {
+   "id": "C31",
+   "label": "右上翼晶片夹梁",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "C32",
+   "label": "右上翼晶片滑座",
+   "key": "dark",
+   "color": "#364568"
+  },
+  {
+   "id": "C33",
+   "label": "右下翼霞光晶片",
+   "key": "glass",
+   "color": "#ff7097"
+  },
+  {
+   "id": "C34",
+   "label": "右下翼晶片夹梁",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "C35",
+   "label": "右下翼晶片滑座",
+   "key": "dark",
+   "color": "#364568"
+  },
+  {
+   "id": "C36",
+   "label": "右下翼根甲",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "C37",
+   "label": "右下翼彗尾后掠甲",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "C38",
+   "label": "右下翼彗尾晶缘",
+   "key": "glass",
+   "color": "#ff7097"
+  },
+  {
+   "id": "D01",
+   "label": "髋部轴座",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "D02",
+   "label": "裙甲联接带",
+   "key": "shade",
+   "color": "#aab2c1"
+  },
+  {
+   "id": "D03",
+   "label": "中央前裙甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "D04",
+   "label": "绯红腰扣",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "D05",
+   "label": "前裙护端",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "D06",
+   "label": "中线后裙甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "D07",
+   "label": "左前裙折甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "D08",
+   "label": "左裙甲上盖",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "D09",
+   "label": "左尾部裙甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "D10",
+   "label": "左侧裙导流甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "D11",
+   "label": "左侧裙折边",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "D12",
+   "label": "右前裙折甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "D13",
+   "label": "右裙甲上盖",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "D14",
+   "label": "右尾部裙甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "D15",
+   "label": "右侧裙导流甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "D16",
+   "label": "右侧裙折边",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "E01",
+   "label": "肩轴套筒",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "E02",
+   "label": "肩球与耳轴",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "E03",
+   "label": "双翼肩座",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "E04",
+   "label": "肩峰上甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "E05",
+   "label": "赤凰折线嵌条",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "E06",
+   "label": "肩外展片",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "E07",
+   "label": "肩前护板",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "E08",
+   "label": "上臂导向甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "E09",
+   "label": "三节肘轴",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "E10",
+   "label": "前臂护瓦",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "E11",
+   "label": "臂侧折脊甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "E12",
+   "label": "绯红腕箍",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "E13",
+   "label": "掌骨与腕球",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "E14",
+   "label": "掌背外甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "E15",
+   "label": "拇指",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "E16",
+   "label": "食指",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "E17",
+   "label": "中指",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "E18",
+   "label": "无名指",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "E19",
+   "label": "小指",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "F01",
+   "label": "肩轴套筒",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "F02",
+   "label": "肩球与耳轴",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "F03",
+   "label": "双翼肩座",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "F04",
+   "label": "肩峰上甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "F05",
+   "label": "赤凰折线嵌条",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "F06",
+   "label": "肩外展片",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "F07",
+   "label": "肩前护板",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "F08",
+   "label": "上臂导向甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "F09",
+   "label": "三节肘轴",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "F10",
+   "label": "前臂护瓦",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "F11",
+   "label": "臂侧折脊甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "F12",
+   "label": "绯红腕箍",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "F13",
+   "label": "掌骨与腕球",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "F14",
+   "label": "掌背外甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "F15",
+   "label": "拇指",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "F16",
+   "label": "食指",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "F17",
+   "label": "中指",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "F18",
+   "label": "无名指",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "F19",
+   "label": "小指",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "G01",
+   "label": "髋球与内连杆",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "G02",
+   "label": "大腿偏角甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "G03",
+   "label": "分段膝轴",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "G04",
+   "label": "斜脊膝甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "G05",
+   "label": "膝前锁块",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "G06",
+   "label": "胫骨与膝后托",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "G07",
+   "label": "胫内侧护瓣",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "G08",
+   "label": "胫外侧护瓣",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "G09",
+   "label": "胫前导流甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "G10",
+   "label": "踝部转架",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "G11",
+   "label": "足背跨踝甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "G12",
+   "label": "踝轴钛环",
+   "key": "shade",
+   "color": "#aab2c1"
+  },
+  {
+   "id": "G13",
+   "label": "靴内支座",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "G14",
+   "label": "赤甲后跟",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "G15",
+   "label": "防滑前掌",
+   "key": "ink",
+   "color": "#181825"
+  },
+  {
+   "id": "G16",
+   "label": "绯红靴尖",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "G17",
+   "label": "珠白足背斜甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "H01",
+   "label": "髋球与内连杆",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "H02",
+   "label": "大腿偏角甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "H03",
+   "label": "分段膝轴",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "H04",
+   "label": "斜脊膝甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "H05",
+   "label": "膝前锁块",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "H06",
+   "label": "胫骨与膝后托",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "H07",
+   "label": "胫内侧护瓣",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "H08",
+   "label": "胫外侧护瓣",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "H09",
+   "label": "胫前导流甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "H10",
+   "label": "踝部转架",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "H11",
+   "label": "足背跨踝甲",
+   "key": "white",
+   "color": "#faf8f2"
+  },
+  {
+   "id": "H12",
+   "label": "踝轴钛环",
+   "key": "shade",
+   "color": "#aab2c1"
+  },
+  {
+   "id": "H13",
+   "label": "靴内支座",
+   "key": "joint",
+   "color": "#414557"
+  },
+  {
+   "id": "H14",
+   "label": "赤甲后跟",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "H15",
+   "label": "防滑前掌",
+   "key": "ink",
+   "color": "#181825"
+  },
+  {
+   "id": "H16",
+   "label": "绯红靴尖",
+   "key": "orange",
+   "color": "#e53e3d"
+  },
+  {
+   "id": "H17",
+   "label": "珠白足背斜甲",
+   "key": "white",
+   "color": "#faf8f2"
+  }
+ ]
+}

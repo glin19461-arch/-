@@ -1,0 +1,150 @@
+/* A full-bleed stage in the browser's top layer. Only interactive controls
+   consume events above the model, so dragging works through the HUD. */
+.orbit-stage .identity-card.crossing { z-index:250!important; opacity:1!important; }
+dialog.hangar {
+  position:fixed; inset:0; overflow:hidden; isolation:isolate; margin:0;
+  width:100vw; height:100dvh; max-height:none; max-width:none; padding:0; border:0;
+  color:#f7f8ff; background:transparent; --margin:4.1vw; --hangar-accent:#a5fff1;
+}
+dialog.hangar:not([open]) { display:block; visibility:hidden; pointer-events:none; }
+.hangar::backdrop { background:transparent; }
+.hangar-deck,.hangar-hud,.wormhole,.hangar-light {
+  position:absolute; inset:0; pointer-events:none;
+}
+.hangar-deck { pointer-events:auto; background:#090e14; }
+.hangar-deck:has(.fallback),.hangar-deck:not(:has(.machine)) {
+  background:#090e14 url('/orbit/workshop.png') center 73% / max(100%,141dvh) 100% no-repeat;
+}
+.hangar-light {
+  mix-blend-mode:screen;
+  background:radial-gradient(ellipse 18% 4% at 50% 73%,#ffdca527,transparent),
+    conic-gradient(from 160deg at 50% 0,transparent,#abcfff15 20deg,transparent 41deg);
+}
+.animated-profile .hangar-light { animation:bay-glow 4s ease-in-out infinite alternate; }
+@keyframes bay-glow { to { opacity:.46; } }
+.hangar .studio-view.starlit {
+  position:absolute; inset:0; padding:0; background:none; overflow:visible; border:0;
+  display:block; isolation:auto; box-shadow:none;
+}
+.hangar .studio-view::before,.hangar .studio-view::after,
+.hangar .spirit-ring,.hangar .scan-ring,.hangar .mood-sign { display:none; }
+.hangar.profile .studio-view .spirit {
+  position:absolute; left:50%; top:44%; transform:translate(-50%,-50%);
+  width: min(62vw,60dvh); touch-action:none;
+}
+.hangar.profile .studio-view .spirit.machine {
+  width:100vw; height:100dvh; left:50%; top:50%; aspect-ratio:auto;
+}
+.hangar-hud::before {
+  content:""; position:absolute; inset:0; opacity:1; transition:opacity .85s;
+  background:linear-gradient(90deg,#02040ade 0%,#02050aa6 13%,#04061421 29%,transparent 39%);
+}
+.hangar.cinematic:not(.needs-review) .hangar-hud::before { opacity:0; }
+.hangar-hud {
+  background:linear-gradient(0deg,#010411a6,transparent 15%,transparent 85%,#00051273);
+  text-shadow:0 1px 9px #030610;
+}
+.hangar-hud button {
+  display:inline-flex; align-items:center; gap:.85em; color:#eef3ff;
+  border:0; padding:6px 0; background:none; text-shadow:inherit;
+}
+.hangar-hud button:hover { color:var(--hangar-accent); }
+.hangar-hud :is(.return-orbit,.next-application,.manifest) { pointer-events:auto; }
+.hangar-hud .return-orbit,.next-application,.unit-call {
+  position:absolute; top:5dvh; font-size:clamp(13px,1vw,23px); letter-spacing:.08em;
+}
+.hangar .return-orbit { left:var(--margin); }
+.hangar .next-application svg { transition:transform .38s cubic-bezier(.2,.93,.22,1.4); }
+.hangar .next-application:hover svg { transform:translateX(7px); }
+.hangar .next-application:active svg { transform:translateX(12px) scale(.78); }
+.hangar.changing .hangar-hud { pointer-events:none; }
+.hangar.changing .hangar-hud * { pointer-events:none; }
+.hangar .next-application,.unit-call { right:var(--margin); }
+.next-application span,.file-stamp { font:500 .9em var(--type-data); color:#a4aec4; letter-spacing:.1em; }
+.next-application span { margin-right:.7em; }
+.hangar .unit-call { top:auto; bottom:5dvh; font:500 clamp(13px,1vw,20px) var(--type-data); letter-spacing:.11em; color:#cee4fb; }
+.manifest {
+  position:absolute; left:var(--margin); bottom:5dvh; max-height:75dvh;
+  width:min(23vw,510px); overflow:auto; overscroll-behavior:contain; scrollbar-width:thin;
+  font-size:clamp(14px,1.02vw,23px); line-height:1.68; padding:1rem 6px 1rem 0;
+  transition:opacity 1s, transform 1s;
+}
+.hangar :is(.manifest,.decision-form,.decisions,.file-feedback,.file-links,.file-stamp,.flight-error) {
+  animation:unseal .44s cubic-bezier(.18,.8,.27,1) backwards;
+}
+.hangar .decision-form .decisions { animation-delay:.08s; }
+@keyframes unseal { from { opacity:0; transform:translateX(-3vw); } }
+/* The turntable may start while the operator is still reading. Keep the
+   pending application anchored and actionable throughout the entire tour. */
+.hangar.cinematic:not(.needs-review) .manifest:not(:focus-within):not(:hover) {
+  opacity:0; transform:translateX(-4vw); pointer-events:none;
+}
+.hangar.cinematic.needs-review .manifest:not(:focus-within):not(:hover) { opacity:.86; }
+
+.flight-status,.file-feedback { display:flex; align-items:center; gap:.8em; color:var(--hangar-accent); letter-spacing:.12em; }
+.flight-status.pending { color:#d5b7ff; }
+.flight-status.away { color:#ffa79c; }
+.flight-status i { width:.46em; height:.46em; border-radius:50%; background:currentColor; box-shadow:0 0 13px currentColor; }
+.flight-status span { color:#dfedffcc; letter-spacing:.04em; }
+.flight-status span::before { content:' / '; color:#808c9d; margin-right:.6em; }
+.manifest h1 {
+  font:590 clamp(34px,3.4vw,110px)/1.32 var(--type-ui); transform:skewX(-5deg);
+  margin:1.2dvh 0 .9dvh; letter-spacing:.05em; overflow-wrap:anywhere;
+}
+.enrolment { font-size:.85em; color:#c1c8d8; overflow-wrap:anywhere; }
+.manifest time { display:block; border-top:1px solid #d6dbff38; padding-top:2.8dvh; margin-top:3.3dvh; font-size:.94em; }
+.leave-reason,.decision-note { margin:.6em 0; color:#dbe3f6; overflow-wrap:anywhere; white-space:pre-line; max-height:17dvh; overflow:auto; }
+.decision-note { color:#a6bedc; font-size:.92em; }
+.manifest .decisions,.file-links { display:flex; gap:1em; }
+.decisions { margin-top:3.7dvh; }
+.hangar-hud .decisions button {
+  border-radius:8em; padding:.62em 1.62em; border:1px solid #dce6ff72;
+  backdrop-filter:blur(12px); background:#02030c42;
+}
+.hangar-hud .decisions .approve {
+  background:linear-gradient(110deg,#e8deff,#b7caff); color:#15102a;
+  text-shadow:none; font-weight:550; border-color:#fff8;
+}
+.hangar-hud .decisions .negative { background:#ffae9f; }
+.hangar-hud .decisions button:hover { transform:translateY(-2px); box-shadow:0 0 28px #8aa4ff73; }
+.hangar-hud .decisions .reject:hover { color:#ffc1ba; border-color:currentColor; }
+.file-links:not(:empty),.file-feedback,.decision-form,.flight-error { margin-top:1em; }
+.hangar-hud .file-links button { font-size:.9em; color:#c8ddff; border-bottom:1px solid #c8ddff60; }
+.flight-error { color:#ffbbab; }
+.decision-form textarea {
+  display:block; width:100%; padding:.72em 1em; margin-top:.6em; font:inherit;
+  background:#080e1ec4; border:1px solid #bbc6ff80; border-radius:12px;
+  color:white; resize:vertical; line-height:1.4;
+}
+.wormhole { width:100%; height:100%; opacity:0; }
+.wormhole.no-gl {
+  background:radial-gradient(ellipse at center,#090b22 5%,#4365de 21%,#c0f7ff 23%,#163764 34%,#070919 57%);
+}
+.hangar .spirit.machine img.fallback {
+  width:min(83vw,105dvh); height:62%; left:50%; top:auto; bottom:27%;
+  transform:translateX(-50%); object-position:center bottom;
+}
+.hangar .hangar-deck .spirit { animation:none; }
+@media (max-aspect-ratio: 29/20), (max-width:1100px) {
+  .hangar-hud::before { background:linear-gradient(0deg,#030509ed,transparent 28%,transparent 86%,#0006); }
+  .manifest {
+    width:92vw; bottom:2dvh; max-height:40dvh; padding:13px 0;
+    display:grid; grid-template-columns:1fr 1.4fr auto; column-gap:2vw;
+    align-items:center; font-size:clamp(13px,1.38vw,18px);
+  }
+  .manifest .flight-status,.manifest h1,.manifest .enrolment { grid-column:1; }
+  .manifest h1 { font-size:clamp(26px,3.5vw,40px); margin:4px 0; }
+  .manifest time { grid-area:1/2; margin:0; padding:0; border:none; }
+  .manifest .leave-reason { grid-area:2/2; margin:0; max-height:9vh; }
+  .manifest .decision-note { grid-area:3/2; margin:0; }
+  .manifest .file-stamp,.manifest .flight-error,.manifest .file-feedback { grid-column:2; }
+  .manifest>.decisions,.manifest>.file-links { grid-column:3; grid-row:1 / span 3; margin:0; }
+  .manifest .decisions { gap:9px; }
+  .manifest .decisions button { padding:.67em 1.25em; }
+  .manifest:has(.decision-form) {
+    display:block; max-height:71dvh; width:min(430px,88vw); padding:20px;
+    background:#050b18dc; border-radius:22px; backdrop-filter:blur(16px);
+  }
+  .unit-call { display:none; }
+  .cinematic:not(.needs-review) .unit-call { display:block; }
+}

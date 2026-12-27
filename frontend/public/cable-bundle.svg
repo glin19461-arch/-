@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-200 0 400 900" width="400" height="900">
+  <defs>
+    <path id="turn" d="M-94 0C-94 115 94 115 94 230" fill="none"/>
+    <g id="strand">
+      <use href="#turn" stroke="#050c18" stroke-width="50"/>
+      <use href="#turn" stroke="currentColor" stroke-opacity=".4" stroke-width="45"/>
+      <use href="#turn" stroke="#172836" stroke-width="37"/>
+      <use href="#turn" stroke="currentColor" stroke-width="12"/>
+      <use href="#turn" stroke="#e6ffff" stroke-width="3"/>
+    </g>
+    <g id="helix">
+      <g opacity=".5" transform="translate(0 230) scale(-1 1)">
+        <use href="#strand" color="#24ffcb" y="-230"/>
+        <use href="#strand" color="#467fff" y="-115"/>
+        <use href="#strand" color="#24ecff"/>
+        <use href="#strand" color="#b897ff" y="115"/>
+      </g>
+      <use href="#strand" color="#24ecff"/>
+      <use href="#strand" color="#b897ff" y="115"/>
+      <use href="#strand" color="#24ffcb" y="230"/>
+      <use href="#strand" color="#467fff" y="345"/>
+    </g>
+  </defs>
+  <use href="#helix" y="-460"/><use href="#helix"/><use href="#helix" y="460"/>
+</svg>
