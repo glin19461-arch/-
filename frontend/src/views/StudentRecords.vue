@@ -3,7 +3,7 @@ import { computed, onMounted, onUnmounted, reactive, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { ChevronLeft, ChevronRight, RotateCw, Search, X } from 'lucide-vue-next'
 import { useVisibleRefresh } from '../stores/visibleRefresh'
-import { previewRole } from '../preview'
+import { previewRole, previewLink } from '../preview'
 import { scenes } from '../character/catalog'
 import RollingNumber from '../components/RollingNumber.vue'
 import { getStudentRequest, listStudentRequests } from '../api/studentRequests'
@@ -245,7 +245,7 @@ watch(() => route.params.id, (id,prev)=>{
             <p v-if="review">{{review.reviewerName}} {{review.reviewedAt?formatDate(review.reviewedAt)+' '+formatDateTime(review.reviewedAt):''}}</p>
           </div>
           <div class="note">提交于 {{formatDate(selectedRequest.submitAt)}} {{formatDateTime(selectedRequest.submitAt)}}</div>
-          <a v-if="previewRole && selectedRequest.status==='pending'" class="primary" :href="route.query.created?'/preview/admin/requests?focus=me':'/preview/admin/requests?request='+selectedRequest.id">在管理端定位我的卡片</a>
+          <a v-if="previewRole && selectedRequest.status==='pending'" class="primary" :href="previewLink(route.query.created?'/admin/requests?focus=me':'/admin/requests?request='+selectedRequest.id)">在管理端定位我的卡片</a>
           <RouterLink class="secondary" to="/student/requests/new">返回请假申请</RouterLink>
         </template>
       </dialog>

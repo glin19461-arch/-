@@ -21,7 +21,7 @@ import {
   UserRound
 } from 'lucide-vue-next'
 import {
-  canPreview, showcase
+  canPreview, showcase, hostedPreview, previewLink
 } from '../preview'
 import {
   authenticate,
@@ -107,7 +107,7 @@ async function choose(i) {
   error.value = ''
   phase.value = preview.value ? 'travel' : 'focus'
   if (!await move(i, preview.value ? 1 : .655)) return
-  if (preview.value) window.location.assign('/preview' + homeForRole(role.value.key))
+  if (preview.value) window.location.assign(previewLink(homeForRole(role.value.key)))
   else showForm()
 }
 async function back() {
@@ -237,7 +237,7 @@ onUnmounted(() => {
       </button>
       <footer>
         <p class="gate-hint" :class="{show:hint}" aria-live="polite">{{hint}}</p>
-        <small v-if="showcase">本机演示　/　数据仅保留在当前标签页</small>
+        <small v-if="showcase">{{ hostedPreview ? '免登录预览　/　请使用示例信息' : '本机演示　/　数据仅保留在当前标签页' }}</small>
         <RouterLink v-else to="/register">注册学生账号 <ArrowUpRight/></RouterLink>
       </footer>
     </div>

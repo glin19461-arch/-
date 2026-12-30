@@ -3,7 +3,7 @@ import { computed, ref, watch } from 'vue'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
 import { ArrowUpRight, ClipboardList, Database, FilePlus2, Leaf, LogOut, Menu, Orbit, X } from 'lucide-vue-next'
 import { vPill } from '../motion'
-import { previewRole } from '../preview'
+import { previewRole, previewLink } from '../preview'
 import { endSession } from '../stores/session'
 
 const props = defineProps({
@@ -22,7 +22,7 @@ watch(() => route.fullPath, () => { sidebarOpen.value = false })
 
 async function signOut() {
   if (previewRole) {
-    window.location.assign('/login')
+    window.location.assign(previewLink('/login'))
     return
   }
   await endSession()
@@ -64,7 +64,7 @@ async function signOut() {
           <div class="topbar-context"><button class="icon-button menu-button" aria-label="打开导航" @click="sidebarOpen = true"><Menu :size="19" /></button><span>{{ isAdmin ? '管理员' : '学生' }}工作区</span><span class="breadcrumb-divider">/</span><strong>{{ isAdmin ? '审批管理' : '请假申请与记录' }}</strong></div>
         <div v-if="previewRole" class="preview-controls preview-bar">
           <span class="prototype-tag">预览中</span>
-          <a class="button button-quiet switch-preview" :href="isAdmin ? '/preview/student/requests/new' : '/preview/admin/requests'">
+          <a class="button button-quiet switch-preview" :href="previewLink(isAdmin ? '/student/requests/new' : '/admin/requests')">
             切换到{{ isAdmin ? '学生' : '管理员' }}
           </a>
           <button class="icon-button" aria-label="退出预览" title="退出预览" @click="signOut"><LogOut :size="16" /></button>

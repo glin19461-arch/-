@@ -4,7 +4,7 @@ import { useRoute, useRouter } from 'vue-router'
 import { ArrowRight, ArrowUpRight, Search, Activity, Cable, ScanSearch, RefreshCw, LogOut, UserRound, X } from 'lucide-vue-next'
 import { useVisibleRefresh } from '../stores/visibleRefresh'
 import { endSession } from '../stores/session'
-import { previewRole } from '../preview'
+import { previewRole, previewLink } from '../preview'
 import AdminReview from './AdminReview.vue'
 import StudentProfile from '../components/StudentProfile.vue'
 import OrbitSeal from '../components/OrbitSeal.vue'
@@ -447,7 +447,7 @@ async function leavePreview(e) {
 }
 async function signOut() {
   await fadeOut()
-  if (previewRole) return window.location.assign('/login')
+  if (previewRole) return window.location.assign(previewLink('/login'))
   await endSession()
   router.push('/login')
 }
@@ -540,7 +540,7 @@ onUnmounted(() => {
           <button @click="showArchive"><ScanSearch/>申请检索</button>
           <button @click="showCable"><Cable/>电缆特写<kbd>C</kbd></button>
           <button :disabled="loading" @click="refresh"><RefreshCw/>刷新学员</button>
-          <a v-if="previewRole" href="/preview/student/requests/new" @click="leavePreview"><UserRound/>切换到学生</a>
+          <a v-if="previewRole" :href="previewLink('/student/requests/new')" @click="leavePreview"><UserRound/>切换到学生</a>
           <button @click="signOut"><LogOut/>{{ previewRole ? '退出预览' : '退出登录' }}</button>
           <small>空格{{ paused ? "继续" : "暂停" }}巡游 · 右键翻面</small>
         </nav>

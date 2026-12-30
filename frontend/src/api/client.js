@@ -1,4 +1,4 @@
-import { previewRole } from '../preview'
+import { previewRole, hostedPreview } from '../preview'
 
 export class ApiError extends Error {
   constructor(message, status, code, fields = {}) {
@@ -17,7 +17,11 @@ export function clearCsrfToken() {
 }
 
 export async function apiFetch(path, options = {}) {
-  if ((import.meta.env.DEV || import.meta.env.MODE === 'showcase') && previewRole) {
+  if (hostedPreview && !previewRole) {
+    if (path === '/api/auth/me') return { user: null }
+    throw new ApiError('在线预览仅使用示例数据。', 403, 'preview_only')
+  }
+  if ((hostedPreview || import.meta.env.DEV || import.meta.env.MODE === 'showcase') && previewRole) {
     const { previewRequest } = await import('../data/previewApi')
     return previewRequest(previewRole, path, options)
   }

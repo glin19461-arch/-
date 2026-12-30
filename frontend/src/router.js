@@ -1,5 +1,5 @@
-import { createRouter, createWebHistory } from 'vue-router'
-import { previewRole, showcase } from './preview'
+import { createRouter, createWebHistory, createWebHashHistory } from 'vue-router'
+import { previewRole, showcase, hostedPreview } from './preview'
 import LoginPage from './views/LoginPage.vue'
 import RegisterStudent from './views/RegisterStudent.vue'
 import StudentBay from './views/StudentBay.vue'
@@ -8,7 +8,7 @@ import { homeForRole, initializeSession, sessionState } from './stores/session'
 
 export function createAppRouter() {
   const router = createRouter({
-    history: createWebHistory(previewRole ? '/preview/' : '/'),
+    history: hostedPreview ? createWebHashHistory(import.meta.env.BASE_URL) : createWebHistory(previewRole ? '/preview/' : '/'),
     routes: [
       { path: '/', redirect: '/login' },
       { path: '/register', name: 'register', component: RegisterStudent, meta: { public: true } },

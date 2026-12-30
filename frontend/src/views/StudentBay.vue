@@ -8,7 +8,7 @@ import { machines, still, isMachine } from '../mecha/models'
 import { factory } from '../mecha/paint'
 import { tones } from '../mecha/studentSignals'
 import { sessionState, endSession } from '../stores/session'
-import { previewRole } from '../preview'
+import { previewRole, previewLink } from '../preview'
 import StudentStage from '../components/StudentStage.vue'
 import BayDoors from '../components/BayDoors.vue'
 import MechaStudio from '../components/MechaStudio.vue'
@@ -137,7 +137,7 @@ async function save(look){
   finally{saving.value=false;wake()}
 }
 async function logout(){
-  if(previewRole)return location.assign('/login')
+  if(previewRole)return location.assign(previewLink('/login'))
   await endSession()
   await router.push('/login')
 }
@@ -220,7 +220,7 @@ onUnmounted(()=>{
         </nav>
         <div class="user">
           <i class="dot"/><span :title="user.account">{{user.display_name}}</span>
-          <a v-if="previewRole" class="role-link" href="/preview/admin/requests"><Activity/>切换到管理员</a>
+          <a v-if="previewRole" class="role-link" :href="previewLink('/admin/requests')"><Activity/>切换到管理员</a>
           <button class="logout-link" :aria-label="previewRole?'退出预览':'退出登录'" @click="logout"><LogOut/></button>
         </div>
       </template>
