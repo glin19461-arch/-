@@ -8,9 +8,9 @@
 
 ## 下载 Windows 版
 
-**[下载完整程序包（Windows x64，约 32 MB）](https://github.com/glin19461-arch/-/releases/download/v1.0.0/LeaveNote-PC-Win64-20261227-090205.zip)** · [版本与校验文件](https://github.com/glin19461-arch/-/releases/tag/v1.0.0)
+**[下载完整程序包（Windows x64，约 32 MB）](https://github.com/glin19461-arch/mecha-leave-system/releases/download/v1.0.0/LeaveNote-PC-Win64-20261227-090205.zip)** · [版本与校验文件](https://github.com/glin19461-arch/mecha-leave-system/releases/tag/v1.0.0)
 
-也可从 [仓库下载目录](downloads/) 获取相同版本的程序包及校验文件。开发者可 [下载 main 分支源码](https://github.com/glin19461-arch/-/archive/refs/heads/main.zip)。v1.0.0 标签保留最早的交付记录，完整代码在 main 分支。
+也可从 [仓库下载目录](downloads/) 获取相同版本的程序包及校验文件。开发者可 [下载 main 分支源码](https://github.com/glin19461-arch/mecha-leave-system/archive/refs/heads/main.zip)。v1.0.0 标签保留最早的交付记录，完整代码在 main 分支。
 
 [认证与权限](AUTHENTICATION.md) · [API 文档](docs/api.md) · [桌面交互](docs/desktop-interactions.md) · [机甲资源](docs/mecha.md)
 

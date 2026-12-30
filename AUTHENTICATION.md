@@ -1,6 +1,6 @@
 # 假条 · 账号、会话与权限
 
-本文对应 [LeaveNote 源码包](https://github.com/glin19461-arch/-/archive/refs/heads/main.zip) 内的路径。正式模式使用 Flask 签名会话 Cookie 和 CSRF 令牌。用户在登录页选择的目镜决定进入哪个界面，服务端根据数据库中的角色授权。系统没有 JWT、Bearer token 或单独的刷新令牌。
+本文对应 [LeaveNote 源码包](https://github.com/glin19461-arch/mecha-leave-system/archive/refs/heads/main.zip) 内的路径。正式模式使用 Flask 签名会话 Cookie 和 CSRF 令牌。用户在登录页选择的目镜决定进入哪个界面，服务端根据数据库中的角色授权。系统没有 JWT、Bearer token 或单独的刷新令牌。
 
 ## 一个申请的完整路径
 
